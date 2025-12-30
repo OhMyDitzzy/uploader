@@ -212,7 +212,6 @@ func main() {
 
 	fmt.Println("🚀 Server running on port", PORT)
 	fmt.Println("📁 Upload dir:", UPLOAD_DIR)
-	fmt.Println("🔑 API Key:", API_KEY)
 	fmt.Println()
 	fmt.Println("📤 Upload: POST /upload (with X-API-Key header)")
 	fmt.Println("📥 Download: GET /files/{filename}")
